@@ -25,3 +25,8 @@ Then I run the tensor board, The graph results are shown as following:
 I tried to plug in another dataset I found online. However, the program keeping downloading tutorial dataset and won't take mine. I still need to figure out what's the program in the code.
 Here's the dataset I prepared. It is similar with the tutorial dataset and it's based on MINST also.
 http://ufldl.stanford.edu/housenumbers/
+
+# 2.	Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
+### a.	Google Conversation API
+### b.	Question answering for images
+### c.	Connect it to Clarifai API or Spark API 
