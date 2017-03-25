@@ -1,3 +1,10 @@
+# 1.	TensorFlow Programming:  
+## Write a TensorFlow program for the following Task.  
+## a.	Implement a CNN model for image classification for the datasets that you consider relevant to your project.
+## b.	Report accuracy and time to build the CNN model.
+## c.	Visualizations (Tensor Board): training, loss, weights etc.
+## In the Wiki Page, include a brief description of your dataset and your approach/results for this task. 
+
 In this model, first I tried to run the class dataset with he CNN model.
 
 Here is the result from python console:
