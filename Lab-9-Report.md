@@ -30,3 +30,13 @@ http://ufldl.stanford.edu/housenumbers/
 ### a.	Google Conversation API
 ### b.	Question answering for images
 ### c.	Connect it to Clarifai API or Spark API 
+
+Here's the screen shot from Google Conversation API set up:
+
+![](https://github.com/nancyynx88/lab9/blob/master/lab9.JPG)
+
+![](https://github.com/nancyynx88/lab9/blob/master/lab9a.JPG)
+
+The time is limited for building everything up.
+
+All the source code are uploaded in the lab9
